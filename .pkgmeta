@@ -6,3 +6,8 @@ ignore:
   - test.txt.bak
   - _FolderStructure.txt
   - README.md.tmp
+  - docs
+  - tests
+  - Core/CLAUDE.md
+  - Parser/CLAUDE.md
+  - UI/CLAUDE.md
